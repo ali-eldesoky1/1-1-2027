@@ -1,0 +1,392 @@
+/* =========================================
+   ALI × TOTA
+   ANIMATIONS SYSTEM
+========================================= */
+
+/* =========================================
+   01 - FADE ANIMATIONS
+========================================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =========================================
+   02 - SCALE ANIMATIONS
+========================================= */
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scaleOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+/* =========================================
+   03 - LOGIN ANIMATIONS
+========================================= */
+
+.login-card {
+  animation: loginAppear 1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes loginAppear {
+  from {
+    opacity: 0;
+
+    transform: translateY(35px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+  }
+}
+
+.login-logo {
+  animation: fadeDown 1s ease both;
+}
+
+.login-decoration span {
+  animation: decorationExpand 1.5s ease both;
+}
+
+@keyframes decorationExpand {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 65px;
+  }
+}
+
+.login-button:active {
+  transform: scale(0.98);
+}
+
+/* =========================================
+   04 - NAVIGATION ANIMATIONS
+========================================= */
+
+.nav-links li {
+  animation: fadeDown 0.6s ease both;
+}
+
+.nav-links li:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.nav-links li:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.nav-links li:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.nav-links li:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.nav-links li:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+.nav-links li:nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+.nav-links li:nth-child(7) {
+  animation-delay: 0.7s;
+}
+
+/* =========================================
+   05 - SCROLL REVEAL
+========================================= */
+
+.reveal {
+  opacity: 0;
+
+  transform: translateY(35px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+
+  transform: translateY(0);
+}
+
+/* =========================================
+   06 - CARDS
+========================================= */
+
+.story-card,
+.letter-card,
+.universe-card,
+.surprise-card,
+.promise-item {
+  transition:
+    transform 0.45s ease,
+    border-color 0.45s ease,
+    background 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.story-card:hover,
+.letter-card:hover,
+.universe-card:hover,
+.surprise-card:hover {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.promise-item:hover {
+  box-shadow: 0 8px 25px rgba(100, 30, 50, 0.12);
+}
+
+/* =========================================
+   07 - BUTTON ANIMATIONS
+========================================= */
+
+button,
+.home-button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.login-button,
+.message-controls button,
+.home-button,
+.back-to-top {
+  transition: all 0.35s ease;
+}
+
+.login-button:active,
+.message-controls button:active {
+  transform: scale(0.97);
+}
+
+/* =========================================
+   08 - MESSAGE ANIMATIONS
+========================================= */
+
+.saved-message {
+  animation: messageAppear 0.8s ease both;
+}
+
+@keyframes messageAppear {
+  from {
+    opacity: 0;
+
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   09 - HOME ANIMATIONS
+========================================= */
+
+.home-overline {
+  animation: fadeDown 1s ease both;
+}
+
+.home-content h1 {
+  animation: fadeUp 1.2s ease both;
+}
+
+.home-description {
+  animation: fadeUp 1.4s ease both;
+}
+
+.home-date {
+  animation: fadeUp 1.6s ease both;
+}
+
+.home-button {
+  animation: fadeUp 1.8s ease both;
+}
+
+/* =========================================
+   10 - FOOTER ANIMATIONS
+========================================= */
+
+.final-logo {
+  animation: softBreathing 4s ease-in-out infinite;
+}
+
+@keyframes softBreathing {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   11 - INPUT ANIMATIONS
+========================================= */
+
+.password-box input,
+.her-message-container textarea {
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.password-box input:focus,
+.her-message-container textarea:focus {
+  box-shadow: 0 0 0 3px rgba(216, 180, 122, 0.06);
+}
+
+/* =========================================
+   12 - PAGE TRANSITIONS
+========================================= */
+
+.login-screen {
+  transition:
+    opacity 0.8s ease,
+    visibility 0.8s ease;
+}
+
+.login-screen.hide {
+  opacity: 0;
+
+  visibility: hidden;
+
+  pointer-events: none;
+}
+
+.main-website {
+  animation: fadeIn 1s ease both;
+}
+
+/* =========================================
+   13 - REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+
+    animation-iteration-count: 1 !important;
+
+    scroll-behavior: auto !important;
+
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================
+   LOADER HIDE ANIMATION
+========================================= */
+
+.loader-screen {
+  transition:
+    opacity 0.7s ease,
+    visibility 0.7s ease;
+}
+
+.loader-screen.loader-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+/* =========================================
+   END ANIMATIONS
+========================================= */

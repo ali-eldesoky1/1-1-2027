@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="theme-color" content="#090609" />
+
+    <meta
+      name="description"
+      content="ALI × TOTA | A New Beginning - 01.01.2027"
+    />
+
+    <title>ALI × TOTA | A New Beginning</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" href="assets/favicon.png" />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/romantic-effects.css" />
+    <link rel="stylesheet" href="css/loader.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- ROMANTIC EFFECTS -->
+    <div id="romanticEffects" aria-hidden="true">
+      <div class="romantic-aura aura-one"></div>
+      <div class="romantic-aura aura-two"></div>
+    </div>
+    <!-- PARTICLES BACKGROUND -->
+    <canvas id="particlesCanvas"></canvas>
+
+    <!-- LOADER -->
+    <div class="loader-screen" id="loaderScreen">
+      <div class="loader-content">
+        <div class="loader-logo">ALI <span>×</span> TOTA</div>
+
+        <div class="loader-line">
+          <span></span>
+        </div>
+
+        <p>Preparing something special...</p>
+      </div>
+    </div>
+
+    <!-- LOGIN SCREEN -->
+    <section class="login-screen" id="loginScreen">
+      <div class="login-wrapper">
+        <div class="login-card">
+          <div class="login-top">
+            <span class="login-date"> 01 · 01 · 2027 </span>
+
+            <div class="login-logo">ALI <span>×</span> TOTA</div>
+
+            <div class="login-decoration">
+              <span></span>
+            </div>
+          </div>
+
+          <div class="login-content">
+            <p class="login-subtitle">A NEW BEGINNING</p>
+
+            <h1>أهلاً بيكي في عالمنا</h1>
+
+            <p class="login-description">في حاجة جميلة مستنياكي هنا...</p>
+
+            <form id="loginForm">
+              <div class="input-group">
+                <label for="password"> كلمة السر </label>
+
+                <div class="password-box">
+                  <input
+                    type="password"
+                    id="password"
+                    placeholder="اكتبي كلمة السر هنا"
+                    autocomplete="off"
+                    required
+                  />
+
+                  <button
+                    type="button"
+                    id="togglePassword"
+                    aria-label="إظهار كلمة المرور"
+                  >
+                    <i class="fa-regular fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+
+              <p class="login-error" id="loginError"></p>
+
+              <button type="submit" class="login-button">
+                <span>افتحي عالمنا</span>
+
+                <i class="fa-solid fa-arrow-left"></i>
+              </button>
+            </form>
+          </div>
+
+          <div class="login-footer">
+            <span>MADE WITH LOVE</span>
+
+            <span>ALI × TOTA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainWebsite" class="main-website" hidden>
+      <!-- NAVIGATION -->
+      <header class="main-header">
+        <nav class="navbar">
+          <a href="#home" class="nav-logo"> ALI <span>×</span> TOTA </a>
+
+          <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home">الرئيسية</a></li>
+
+            <li><a href="#story">حكايتنا</a></li>
+
+            <li><a href="#letters">رسائلنا</a></li>
+
+            <li><a href="#universe">عالمنا</a></li>
+
+            <li><a href="#promises">وعودنا</a></li>
+
+            <li><a href="#surprises">المفاجآت</a></li>
+
+            <li><a href="#herMessage">رسالتك</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- HOME SECTION -->
+      <section class="home-section" id="home">
+        <div class="home-content">
+          <p class="home-overline">OUR STORY CONTINUES</p>
+
+          <h1>
+            بداية جديدة
+            <span>لحكاية مميزة</span>
+          </h1>
+
+          <p class="home-description">
+            مش كل البدايات بتكون مجرد تاريخ، في بدايات بتكون حكاية كاملة.
+          </p>
+
+          <div class="home-date">01 <span>/</span> 01 <span>/</span> 2027</div>
+
+          <a href="#story" class="home-button">
+            اكتشفي حكايتنا
+            <i class="fa-solid fa-arrow-down"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- STORY SECTION -->
+      <section class="story-section" id="story">
+        <div class="section-heading">
+          <span>CHAPTER ONE</span>
+
+          <h2>حكايتنا</h2>
+
+          <p>لكل حكاية بداية، ودي كانت بدايتنا.</p>
+        </div>
+
+        <div id="storyTimeline" class="story-timeline"></div>
+      </section>
+
+      <!-- LETTERS SECTION -->
+      <section class="letters-section" id="letters">
+        <div class="section-heading">
+          <span>WORDS FROM THE HEART</span>
+
+          <h2>رسائل ليكي</h2>
+
+          <p>كلام يمكن الحروف متكفيش توصفه.</p>
+        </div>
+
+        <div class="letters-container" id="lettersContainer"></div>
+      </section>
+
+      <!-- UNIVERSE SECTION -->
+      <section class="universe-section" id="universe">
+        <div class="section-heading">
+          <span>JUST BETWEEN US</span>
+
+          <h2>عالمنا الخاص</h2>
+
+          <p>تفاصيل صغيرة، لكنها بتعني لنا كتير.</p>
+        </div>
+
+        <div class="universe-container" id="universeContainer"></div>
+      </section>
+
+      <!-- PROMISES SECTION -->
+      <section class="promises-section" id="promises">
+        <div class="section-heading">
+          <span>OUR PROMISES</span>
+
+          <h2>وعودنا</h2>
+
+          <p>لأن أجمل الحكايات بتتبني بالصدق والاهتمام.</p>
+        </div>
+
+        <div class="promises-container" id="promisesContainer"></div>
+      </section>
+
+      <!-- SURPRISES SECTION -->
+      <section class="surprises-section" id="surprises">
+        <div class="section-heading">
+          <span>A LITTLE SURPRISE</span>
+
+          <h2>صندوق المفاجآت</h2>
+
+          <p>في حاجات حلوة لسه مستنياكي تكتشفيها.</p>
+        </div>
+
+        <div class="surprises-container" id="surprisesContainer"></div>
+      </section>
+
+      <!-- HER MESSAGE SECTION -->
+      <section class="her-message-section" id="herMessage">
+        <div class="section-heading">
+          <span>YOUR WORDS MATTER</span>
+
+          <h2>رسالة من قلبك</h2>
+
+          <p>المرة دي الدور عليكي...</p>
+        </div>
+
+        <div class="her-message-container">
+          <div class="message-intro">
+            <h3>عايز أسمع منك إنتي.</h3>
+
+            <p>
+              اكتبي كل اللي جواكي، كل كلمة نفسك تقوليها، وكل إحساس حابة تشاركيني
+              بيه.
+            </p>
+          </div>
+
+          <form id="herMessageForm">
+            <textarea
+              id="herMessageInput"
+              placeholder="اكتبي رسالتك من قلبك هنا..."
+              maxlength="5000"
+              required
+            ></textarea>
+
+            <div class="message-controls">
+              <span id="characterCount"> 0 / 5000 </span>
+
+              <button type="submit" id="saveMessage">
+                <i class="fa-solid fa-feather"></i>
+
+                احفظي رسالتك
+              </button>
+            </div>
+          </form>
+
+          <div class="saved-message" id="savedMessage" hidden>
+            <span>YOUR MESSAGE</span>
+
+            <h3>رسالتك محفوظة ❤️</h3>
+
+            <p id="savedMessageText"></p>
+
+            <small id="savedMessageDate"></small>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL SECTION -->
+      <footer class="final-section">
+        <div class="final-content">
+          <span>THE BEGINNING OF SOMETHING BEAUTIFUL</span>
+
+          <h2>ولسه الحكاية مكملة...</h2>
+
+          <div class="final-logo">ALI <span>×</span> TOTA</div>
+
+          <p>01 · 01 · 2027</p>
+
+          <small> MADE WITH LOVE </small>
+        </div>
+      </footer>
+
+      <!-- BACK TO TOP -->
+      <button id="backToTop" class="back-to-top" aria-label="العودة للأعلى">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+    </main>
+
+    <!-- AUDIO -->
+    <audio id="backgroundMusic" preload="auto" loop>
+      <source src="assets/music.mp3" type="audio/mpeg" />
+    </audio>
+    <!-- JAVASCRIPT -->
+    <script src="js/particles.js"></script>
+    <script src="js/login.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/surprises.js"></script>
+    <script src="js/her-message.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations-effects.js"></script>
+  </body>
+</html>

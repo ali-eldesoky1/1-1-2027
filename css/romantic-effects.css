@@ -1,0 +1,283 @@
+/* =========================================
+   ALI × TOTA
+   ROMANTIC ANIMATIONS
+========================================= */
+
+/* =========================================
+   01 - MOVING BURGUNDY AURA
+========================================= */
+
+#romanticEffects {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.romantic-aura {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.12;
+  animation: auraMove 18s ease-in-out infinite alternate;
+}
+
+.aura-one {
+  background: #9e4058;
+  top: -200px;
+  right: -150px;
+}
+
+.aura-two {
+  background: #b47a45;
+  bottom: -250px;
+  left: -150px;
+  animation-delay: -9s;
+}
+
+@keyframes auraMove {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(100px, 80px) scale(1.2);
+  }
+
+  100% {
+    transform: translate(-60px, -50px) scale(0.9);
+  }
+}
+
+/* =========================================
+   02 - GOLDEN GLOW ON CARDS
+========================================= */
+
+.universe-card,
+.surprise-card,
+.letter-card,
+.story-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.universe-card:hover,
+.surprise-card:hover,
+.letter-card:hover,
+.story-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(214, 170, 123, 0.5);
+  box-shadow:
+    0 10px 35px rgba(158, 64, 88, 0.15),
+    0 0 20px rgba(214, 170, 123, 0.08);
+}
+
+/* =========================================
+   03 - GOLDEN LIGHT EFFECT
+========================================= */
+
+.universe-card::before,
+.surprise-card::before,
+.letter-card::before,
+.story-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(214, 170, 123, 0.07),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.8s ease;
+  pointer-events: none;
+}
+
+.universe-card:hover::before,
+.surprise-card:hover::before,
+.letter-card:hover::before,
+.story-card:hover::before {
+  left: 150%;
+}
+
+/* =========================================
+   04 - MESSAGE REVEAL
+========================================= */
+
+.universe-answer:not([hidden]),
+.surprise-message:not([hidden]) {
+  animation: messageReveal 0.8s ease both;
+  transform-origin: top center;
+}
+
+@keyframes messageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+    filter: blur(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+/* =========================================
+   05 - BUTTON GLOW
+========================================= */
+
+.universe-answer-btn,
+.surprise-open-btn {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.universe-answer-btn:hover,
+.surprise-open-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px rgba(214, 170, 123, 0.18);
+}
+
+/* =========================================
+   06 - REDUCE MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .romantic-aura,
+  .universe-answer:not([hidden]),
+  .surprise-message:not([hidden]) {
+    animation: none !important;
+  }
+
+  .universe-card,
+  .surprise-card,
+  .letter-card,
+  .story-card {
+    transition: none !important;
+  }
+}
+
+/* =========================================
+   07 - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .romantic-aura {
+    width: 300px;
+    height: 300px;
+    filter: blur(75px);
+  }
+
+  .universe-card:hover,
+  .surprise-card:hover,
+  .letter-card:hover,
+  .story-card:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   08 - FLOATING HEARTS & ROSE PETALS
+========================================= */
+
+.romantic-floating-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -30px;
+  color: #9e4058;
+  animation: floatingHeart linear forwards;
+  text-shadow: 0 0 8px rgba(158, 64, 88, 0.3);
+}
+
+@keyframes floatingHeart {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+  }
+}
+
+.falling-petal {
+  position: absolute;
+  top: -25px;
+  width: 10px;
+  height: 15px;
+  background: linear-gradient(135deg, #9e4058, #641e32);
+  border-radius: 80% 10% 80% 10%;
+  opacity: 0.45;
+  animation: fallingPetal linear forwards;
+}
+
+@keyframes fallingPetal {
+  0% {
+    transform: translate(0, -20px) rotate(0deg);
+  }
+
+  50% {
+    transform: translate(45px, 50vh) rotate(180deg);
+  }
+
+  100% {
+    transform: translate(-35px, 110vh) rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .romantic-floating-container {
+    display: none;
+  }
+}
+
+/* =========================================
+   MOBILE TOUCH FIX
+========================================= */
+
+/* إزالة اللون الأزرق عند الضغط */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* إزالة إطار التركيز الافتراضي */
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+
+/* منع بقاء تأثير Hover على الموبايل */
+@media (hover: none) and (pointer: coarse) {
+  button:hover,
+  a:hover {
+    transform: none;
+    filter: none;
+  }
+
+  button:active,
+  a:active {
+    transform: scale(0.97);
+  }
+}
